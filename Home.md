@@ -34,7 +34,7 @@ Following thresholds are supported for change coupling
   Minimum degree for change coupling in percent. Default is 40. <br/>
   This means that the probability that file A changes when file B is changed is 0.4.
 * MinCouplingForChangeCoupling <br/>
-  Minmum number of couplings. Default is 20.
+  Minmum number of couplings. Default is 5.
 * MaxItemsInChangesetForChangeCoupling <br/>
   Maximum items in a change set. Default is 300. Allows to ignore larger merge commits.
 
