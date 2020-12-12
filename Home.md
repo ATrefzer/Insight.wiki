@@ -37,21 +37,3 @@ Following thresholds are supported for change coupling
   Minmum number of couplings. Default is 5.
 * MaxItemsInChangesetForChangeCoupling <br/>
   Maximum items in a change set. Default is 300. Allows to ignore larger merge commits.
-
-
-## Show change coupling for logical components instead of files
-In order to show change couplings for logical components instead of files put a mapping file with the exact name **logical_components.xml** into your Cache directory.
-
-The file looks like this:
-
-```
-<Mappings>
-    <Mapping key="\Insight\" value="Application" />
-    <Mapping key="Insight.Analyzers" value="Analyzers" />
-    <Mapping key="Insight.GitProvider" value="Git" />
-    <Mapping key="Insight.SvnProvider" value="Svn" />
-    <Mapping key="Insight.Metrics" value="Metrics" />
-    <Mapping key="Insight.Shared" value="Shared" />
-</Mappings>
-```
-
